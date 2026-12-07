@@ -1,6 +1,6 @@
-# Sticker Yoink website
+# Yeetz website
 
-Public site for Sticker Yoink, served by GitHub Pages at https://nybbly.github.io/yoink-website/
+Public site for Yeetz, served by GitHub Pages at https://nybbly.github.io/yoink-website/
 Static HTML only (no build step).
 
 - `index.html`: app page (hero, how it works, features, FAQ, social preview tags)
